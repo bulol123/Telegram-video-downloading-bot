@@ -126,7 +126,7 @@ Inline mode (`@your_bot query`) must be enabled once via [@BotFather](https://t.
 2. Start the bot:
 
 ```bash
-python kod-pro.py
+python kod.py
 ```
 
 (Use whatever the script file is called in your copy.)
